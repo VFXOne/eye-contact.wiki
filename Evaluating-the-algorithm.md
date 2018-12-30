@@ -1,0 +1,5 @@
+If you wish to evaluate the algorithm using another dataset, here's how to do it.
+
+Note: ## If you plan to evaluate the algorithm using the [MPIIGaze dataset](https://www.mpi-inf.mpg.de/de/abteilungen/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze) the described method won't work. Because the MPIIGaze dataset only provides cropped eye images and the algorithm requires full face images (if the face detector doesn't detect any face it'll skip the frame).
+
+First you need a video of the frames you want to use. This repository already includes two scripts to generate a video from the [Columbia Gaze dataset](http://www.cs.columbia.edu/CAVE/databases/columbia_gaze/) and the [MPIIGaze dataset](https://www.mpi-inf.mpg.de/de/abteilungen/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze) (even though it doesn't work with this method) that you can find [here](https://github.com/VFXOne).
