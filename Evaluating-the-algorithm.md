@@ -1,5 +1,28 @@
 If you wish to evaluate the algorithm using another dataset, here's how to do it.
 
-Note: ## If you plan to evaluate the algorithm using the [MPIIGaze dataset](https://www.mpi-inf.mpg.de/de/abteilungen/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze) the described method won't work. Because the MPIIGaze dataset only provides cropped eye images and the algorithm requires full face images (if the face detector doesn't detect any face it'll skip the frame).
+Note: If you plan to evaluate the algorithm using the [MPIIGaze dataset](https://www.mpi-inf.mpg.de/de/abteilungen/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze) the described method won't work. Because the MPIIGaze dataset only provides cropped eye images and the algorithm requires full face images (if the face detector doesn't detect any face it'll skip the frame).
 
-First you need a video of the frames you want to use. This repository already includes two scripts to generate a video from the [Columbia Gaze dataset](http://www.cs.columbia.edu/CAVE/databases/columbia_gaze/) and the [MPIIGaze dataset](https://www.mpi-inf.mpg.de/de/abteilungen/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze) (even though it doesn't work with this method) that you can find [here](https://github.com/VFXOne).
+Second note: The script is using [matplotlib](https://matplotlib.org/users/installing.html) which is assumed to be installed
+
+* First you need a video of the frames you want to use. This repository already includes two scripts to generate a video from the [Columbia Gaze dataset](http://www.cs.columbia.edu/CAVE/databases/columbia_gaze/) and the [MPIIGaze dataset](https://www.mpi-inf.mpg.de/de/abteilungen/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze) (even though it doesn't work with this method) that you can find [here](https://github.com/VFXOne). These scripts will also generate the ground truth data used for the comparison.
+
+* Then you need to run the demo with the video. Navigate to the ```src``` folder and type
+```
+python eye-contact.py --from_video custom_video.mp4 --store_annotated_frames true
+```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Where ```custom_video.mp4``` is the video you want to use to evaluate. It does not need to be a ```.mp4``` file, most of the video format are supported. 
+
+* Once the program has terminated, you will see a file named ```angle_computed.txt``` in the ```src``` folder. This file contains the angle data in the format 
+```
+<frame number> <phi> <theta>
+```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If you are not using one of the provided scripts your ground truth file have to comply with this format!
+
+* Now your ground truth file and the computed angles file should be in the ```src``` folder. You can start the comparison script with
+```
+python compare_angles.py --computed_file angle_computed.txt --truth_file angle_data.txt
+```
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; You can replace ```angle_data.txt``` by you own ground truth file. 
+The script will show 4 graphs that you can manipulate and save.
+
+### Optionnal arguments
