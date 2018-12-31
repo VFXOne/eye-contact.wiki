@@ -1,5 +1,12 @@
 # How to use it
-You can see the available commands by typing ```python eye-contact.py --help``` when in the ```src``` folder. 
+You can simply run
+```
+cd src
+python eye-contact.py
+```
+and it will use your webcam as input.
+
+To see the available commands, type ```python eye-contact.py --help``` when in the ```src``` folder. 
 The most useful commands are:
 
 * ```--from_video``` let's you specify the video that will be used as input for the algorithm. By default it is using the webcam.
