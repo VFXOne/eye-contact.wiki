@@ -4,7 +4,7 @@ Note: If you plan to evaluate the algorithm using the [MPIIGaze dataset](https:/
 
 Second note: The script is using [matplotlib](https://matplotlib.org/users/installing.html) which is assumed to be installed
 
-* First you need a video of the frames you want to use. This repository already includes two scripts to generate a video from the [Columbia Gaze dataset](http://www.cs.columbia.edu/CAVE/databases/columbia_gaze/) and the [MPIIGaze dataset](https://www.mpi-inf.mpg.de/de/abteilungen/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze) (even though it doesn't work with this method) that you can find [here](https://github.com/VFXOne). These scripts will also generate the ground truth data used for the comparison.
+* First you need a video of the frames you want to use. This repository already includes two scripts to generate a video from the [Columbia Gaze dataset](http://www.cs.columbia.edu/CAVE/databases/columbia_gaze/) and the [MPIIGaze dataset](https://www.mpi-inf.mpg.de/de/abteilungen/computer-vision-and-multimodal-computing/research/gaze-based-human-computer-interaction/appearance-based-gaze-estimation-in-the-wild-mpiigaze) (even though it doesn't work with this method) that you can find [here](https://github.com/VFXOne/eye-contact/wiki/Creating-video-from-MPIIGaze-or-Columbia-Gaze-dataset). These scripts will also generate the ground truth data used for the comparison.
 
 * Then you need to run the demo with the video. Navigate to the ```src``` folder and type
 ```
