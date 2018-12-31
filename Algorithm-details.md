@@ -25,6 +25,17 @@ This step uses *dlib*'s library and works pretty well when the faces are correct
 The frame is then cropped to only the eye region using the previously detected eye landmarks.
 
 ### Gaze estimation
+The gaze angles are obtained by feeding 36 features into a Support Vector Regression machine:
+* 8 points from the iris edge
+* 8 points from the eyelids edge
+* the iris center
+* a raw estimation of the gaze obtained by substracting the eyeball center (the midpoint between the leftmost and the rightmost eye landmark) by the iris center.
+
+This step outputs the gaze vector consisting of two angles: Theta (vertical) and Phi (horizontal).
 
 ### Eye contact detection
-This simple final step ...
+This simple final step classifies the gaze vector in two categories: looking at the camera or not. 
+
+The threshold is set to 5°. That means the gaze angles should satisfy
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="https://latex.codecogs.com/gif.latex?\mid&space;\phi&space;\mid&space;<&space;threshold&space;\textbf{&space;and&space;}&space;\mid&space;\theta&space;\mid&space;<&space;threshold" title="\mid \phi \mid < threshold \textbf{ and } \mid \theta \mid < threshold" />
