@@ -26,3 +26,12 @@ python compare_angles.py --computed_file angle_computed.txt --truth_file angle_d
 The script will show 4 graphs that you can manipulate and save.
 
 ### Optionnal arguments
+You can run the scripts with several optionnal arguments:
+
+* ```--save_errors``` creates a file and store the errors in the following format if set to ```true```:
+
+> *phi angles:* ```<array of phi angles>```, *phi errors* ```<array of corresponding phi errors>```
+
+> *theta angles:* ```<array of theta angles>```, *theta errors* ```<array of corresponding theta errors>```
+
+> *Associated frame number:* ```<frame number associated with each value>```
