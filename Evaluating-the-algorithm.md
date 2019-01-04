@@ -35,3 +35,9 @@ You can run the scripts with several optionnal arguments:
 > *theta angles:* ```<array of theta angles>```, *theta errors* ```<array of corresponding theta errors>```
 
 > *Associated frame number:* ```<frame number associated with each value>```
+
+* ```--show_max_error``` prints the associated frame number of the images with the highest errors for both Phi and Theta angles if set to `true`.
+
+* ```--show_min_error``` similar to the previous optionnal argument but shows the 10 frames with the lowest error.
+
+* ```--show_average_error``` similarly but shows 10 of the average frames for the two angles.
