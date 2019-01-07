@@ -14,12 +14,12 @@ or
 video_from_MPIIGaze.py --number_of_frames 150
 ```
 
-By default the generated annotation file specifies what value correspond to which angle:
+By default the generated annotation file does not specifies what value correspond to which angle:
 ```
-Frame index: <frame index> Phi: <phi angle> Theta: <theta angle>
+<frame index> <phi angle> <theta angle>
 ```
-But if you want to use this file with the provided `compare_angles.py`script you will have to deactivate the line annotations by using the `--annotate_line` argument, e.g.:
+The annotation file must have this format to work with the `compare_angles.py` script also provided. But if you want to see what value correspond to what, you can do so by running the script with this optional argument:
 ```
-video_from_ColumbiaGaze.py --number_of_frames 200 --annotate_lines false
+video_from_ColumbiaGaze.py --number_of_frames 200 --annotate_lines true
 ```
 The name of the resulting video file will be indicated once the script has terminated.
