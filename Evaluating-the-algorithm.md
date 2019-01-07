@@ -25,8 +25,8 @@ python compare_angles.py --computed_file angle_computed.txt --truth_file angle_d
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; You can replace ```angle_data.txt``` by you own ground truth file. 
 The script will show 4 graphs that you can manipulate and save.
 
-### Optionnal arguments
-You can run the scripts with several optionnal arguments:
+### Optional arguments
+You can run the scripts with several optional arguments:
 
 * ```--save_errors``` creates a file and store the errors in the following format if set to ```true```:
 
@@ -38,6 +38,6 @@ You can run the scripts with several optionnal arguments:
 
 * ```--show_max_error``` prints the associated frame number of the images with the highest errors for both Phi and Theta angles if set to `true`.
 
-* ```--show_min_error``` similar to the previous optionnal argument but shows the 10 frames with the lowest error.
+* ```--show_min_error``` similar to the previous optional argument but shows the 10 frames with the lowest error.
 
 * ```--show_average_error``` similarly but shows 10 of the average frames for the two angles.
