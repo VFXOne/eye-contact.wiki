@@ -36,7 +36,7 @@ The gaze angles are obtained by feeding 36 features into a Support Vector Regres
 * 8 points from the iris edge
 * 8 points from the eyelids edge
 * the iris center
-* a raw estimation of the gaze obtained by substracting the eyeball center (the midpoint between the leftmost and the rightmost eye landmark) by the iris center.
+* a raw estimation of the gaze obtained by subtracting the eyeball center (the midpoint between the leftmost and the rightmost eye landmark) by the iris center.
 
 This step outputs the gaze vector consisting of two angles: Theta (vertical) and Phi (horizontal).
 
