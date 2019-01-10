@@ -23,7 +23,7 @@ python eye-contact.py --from_video custom_video.mp4 --store_annotated_frames tru
 python compare_angles.py --computed_file angle_computed.txt --truth_file angle_data.txt
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; You can replace ```angle_data.txt``` by you own ground truth file. 
-The script will show 4 graphs that you can manipulate and save.
+The script will print the eye contact accuracy and show 4 graphs that you can manipulate and save.
 
 ### Optional arguments
 You can run the scripts with several optional arguments:
@@ -36,7 +36,7 @@ You can run the scripts with several optional arguments:
 
 > *Associated frame number:* ```<frame number associated with each value>```
 
-* ```--show_max_error``` prints the associated frame number of the images with the highest errors for both Phi and Theta angles if set to `true`.
+* ```--show_max_error``` prints the associated frame number of the images with the highest errors for both Phi and Theta angles. The default value is set to `true`.
 
 * ```--show_min_error``` similar to the previous optional argument but shows the 10 frames with the lowest error.
 
